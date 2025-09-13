@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .A{
+            height:300px;
+            width:300px;
+            background: red;
+            transition: 2.6s;
+            margin-top:150px;
+            margin-left: 400px;
+            transform: skewX(145deg);
+            transform:skewY(145deg);
+        }
+        .B{
+            height:500px;
+            width:500px;
+            background-color: blue;
+            margin-top: 300px;
+            margin-left: 200px;
+            transform: skewX(145deg);
+            transform: skewY(145deg);
+            transition: 2s;
+
+        }
+        .B:hover{
+            background: yellow;
+            transition: 1s;
+            background: linear-gradient(red,green,yellow);
+            background: radial-gradient(red,blue,purple);
+        }
+    </style>
+</head>
+<body>
+    <div class="A"></div>
+    <div class="B"></div>
+</body>
+</html>

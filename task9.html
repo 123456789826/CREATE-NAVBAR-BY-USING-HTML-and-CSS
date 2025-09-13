@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button{
+            text-align:center;
+            
+        }
+        button{
+            background: orange;
+            padding:10px;
+            border-width: 1px;
+        }
+        button:hover{
+            background: yellow;
+        }
+        label{
+            display:flex;
+        }
+    </style>
+</head>
+<body>
+    <h2>Make a Registration Form by using form and tables tag</h2>
+    <br><hr>
+    <form>
+        <table>
+        <div>
+            <b><label for="student">Student Mobile Number:</label>
+            <input type="text"id="student"name="student"placeholder="Enter your Mobile Number">
+            
+        </div><br>
+         <div>
+            <label for="student">Student Full Name :</label>
+            <input type="text"id="student"name="student"placeholder="Enter Student Name">
+        </div><br>
+        <div>
+            <label for="Training">Choose Training:</label>
+            <input list="Trainings"id="Training"name="Training"placeholder="Choose training">
+            <datalist id="Trainings">
+                <option value="Java">
+                <option value="Python">Python
+                <option value="JS">JS
+                <option value="Php">Php
+            </datalist>
+        </div><br>
+        <div>
+            <label for="Technology">Choose Technology:</label>
+            <input list="Technologies"id="Technology"name="Technology"placeholder="Choose Technology">
+            <datalist id="Technologies">
+                <option value="JAVA">
+                 <option value="Python">
+            </datalist>
+        </div><br>
+        <div>
+            <label for="Education">Select Your Education:</label>
+            <input list="education"id="Education"name="Education"placeholder="Select Your Education">
+            <datalist id="education">
+                <option value="B-TECK">
+                 <option value="B.S.C">
+                <option value="B-PHARMA">
+                <option value="BCA">
+                
+        </div><br>
+        <div>
+         <label for="Education">Select Your Year:</label>
+            <input list="YEAR"id="Education"name="Education"placeholder="Select Your Year">
+            <datalist id="YEAR">
+                <option value="1 YEAR">
+                 <option value="2 YEAR">
+                <option value="3 YEAR">
+                <option value="4 YEAR">
+                </div>
+        <div><br>
+            <label for="Father">Student Father's Name:</label>
+            <input type="text"id="Father"name="Father"placeholder="Enter Student Father's Name">
+
+        </div><br>
+        <div>
+            <label for="Email">Student Email(Optional):</label>
+            <input type="text"id="Email"name="Email"placeholder="Enter Student Email ID">
+        </div><br>
+        <div>
+            <label for="Alternate">Student Alternate Mobile(Optional):</label>
+            <input type="tel"id="Alternate"name="Alternate" placeholder=" Student Alternate Mobile"> 
+        </div><br>
+        <div>
+            <label for="college">Student College Name:</label>
+            <input type="text"id="college"name="college"placeholder="Enter Student College Name">
+        </div><br>
+        <div>
+            <label for="py">Payment Type</label><br><br>
+            <input type="radio"id="py"name="py">Registration Fee<br>
+            <input type="radio"id="py"name="py">Full Fee
+        </div><br>
+        <div>
+            <label for="Amount">Amount to Pay Now</label><br>
+            <input type="text"id="Amount" name="Amount"value="500">
+        </div>
+        <div class="button">
+        <label for="Register Now"></label>
+        <button type="submit">Register Now</button>
+        </div>
+ 
+        </table>
+    </form>
+</body>
+</html>

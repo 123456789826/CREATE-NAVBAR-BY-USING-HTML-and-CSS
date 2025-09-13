@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration form</title>
+        <style>
+            h1{
+                text-align: center;
+                border-style:dashed;
+                background-color: yellow;
+                padding:10px;
+                margin:10px
+            }
+           form{
+                border:2px solid red;
+                
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Registration Form</h1><hr>
+        <center>
+        <form class="center">
+            <label for="fname">Enter your full name</label>
+            <input type="text" name="fname"id="fname"><hr>
+            <label for="Father name"> Father name</label>
+            <input type="text"name="father name"id="father name"><hr>
+            <label for="Branch"> Enter the Branch</label>
+            <input type="text"name="branch"id="branch"><hr>
+            <label for="year">Enter the year</label>
+            <input type="radio"name="year">1year<input type="radio"name="year">2 year<input type="radio" name="year">3 year<input type="radio"name="year">4 year<hr>
+            <label for="College">Enter the college</label>
+            <input type="text"name="college"id="college"><hr>
+            <label for="Address">Address</label>
+            <input type="address"name="Address"id="Address"><hr>
+            <label for="browser">Choose a browser</label>
+            <input list="browsers"name="browser"id="browser">
+            <datalist id="browsers">
+                <option value="Python">
+                <option value="Java">
+                <option value="Mern">
+                <option value="Js">
+            </datalist>
+            <hr>
+            <label for="submit"></label>
+            <input type="submit"name="submit"id="submit">
+            
+            
+
+            </label>
+            
+        </form>
+    </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+        }
+        ul{
+            list-style-type:none;
+        }
+        ul li{
+            height:50px;
+            width:254px;
+            background-color: #419cac;
+            text-align: center;
+            
+            font-size: 16px;
+            float: left;
+            font-family: Times New Roman;
+            
+
+        }
+        ul li a{
+            text-decoration: none;
+            line-height: 50px;
+            color:white;
+
+
+        }
+        ul li a:hover{
+            background: red;
+            color:white;
+            display: block;
+            transition: 0.2s;
+            
+        }
+        ul ul{
+            display:none;
+        }
+        ul li:hover>ul{
+            display: block;
+        }
+        ul ul ul{
+            margin-left: 150px;
+            
+        }
+        .A{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        body{
+            background:#9b5de5;
+           
+        }
+        
+    
+    </style>
+</head>
+<body>
+    <ul>
+        <li class="A"><a href="">Logo</a></li>
+        <li><a href="">HOME</a></li>
+        <li class="B"><a href="">HTML&CSS</a> 
+            <ul class="C">
+                <li><a href="">Web Design</a></li>
+                <li><a href="">Login Forms</a></li>
+                <li><a href="">Card Design</a></li>
+                <li><a href="">More > </a>
+                    <ul>
+                        <li><a href="">Neumorphism</a></li>
+                        <li><a href="">Pre-loader</a></li>
+                        <li><a href="">Glassmorphism</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li><a href="">JAVASCRIPT</a></li>
+        <li><a href="">ABOUT US</a></li>
+        <li><a href="">🔍</a></li>
+    </ul>
+</body>
+</html>
